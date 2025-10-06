@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#f8f9fa">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Menu Item"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="#2c3e50"
+            android:layout_marginVertical="20dp" />
+
+        <!-- Dish Name -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dish Name"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#2c3e50"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/dishNameEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter dish name"
+            android:background="@android:drawable/edit_text"
+            android:padding="15dp"
+            android:textSize="16sp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Description -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Description"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#2c3e50"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/descriptionEditText"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:hint="Enter dish description"
+            android:background="@android:drawable/edit_text"
+            android:padding="15dp"
+            android:textSize="16sp"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Course Selection -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Course"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#2c3e50"
+            android:layout_marginBottom="8dp" />
+
+        <RadioGroup
+            android:id="@+id/courseRadioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/radioStarters"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Starters"
+                android:textSize="16sp"
+                android:padding="10dp" />
+
+            <RadioButton
+                android:id="@+id/radioMains"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mains"
+                android:textSize="16sp"
+                android:padding="10dp" />
+
+            <RadioButton
+                android:id="@+id/radioDesserts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Desserts"
+                android:textSize="16sp"
+                android:padding="10dp" />
+
+            <RadioButton
+                android:id="@+id/radioBeverages"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Beverages"
+                android:textSize="16sp"
+                android:padding="10dp" />
+
+            <RadioButton
+                android:id="@+id/radioAppetizers"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Appetizers"
+                android:textSize="16sp"
+                android:padding="10dp" />
+        </RadioGroup>
+
+        <!-- Price -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Price ($)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#2c3e50"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/priceEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="0.00"
+            android:background="@android:drawable/edit_text"
+            android:padding="15dp"
+            android:textSize="16sp"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="30dp" />
+
+        <!-- Buttons -->
+        <Button
+            android:id="@+id/submitButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add to Menu"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:background="#27ae60"
+            android:textColor="#ffffff"
+            android:padding="15dp"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/cancelButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cancel"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:background="#e74c3c"
+            android:textColor="#ffffff"
+            android:padding="15dp" />
+
+    </LinearLayout>
+</ScrollView>
