@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#f8f9fa">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Foodies - Chef's Menu"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:textColor="#2c3e50"
+                android:layout_marginVertical="20dp" />
+
+            <TextView
+                android:id="@+id/totalItemsText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Total Menu Items: 0"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#e74c3c"
+                android:background="@drawable/total_items_background"
+                android:padding="12dp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="20dp" />
+
+            <Button
+                android:id="@+id/addAllButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Add All Items to Cart"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="#27ae60"
+                android:textColor="#ffffff"
+                android:padding="15dp"
+                android:layout_marginBottom="20dp" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp" />
+
+            <Button
+                android:id="@+id/addButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="+ Add Menu Item"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="#3498db"
+                android:textColor="#ffffff"
+                android:padding="15dp" />
+            <Button
+                android:id="@+id/quickAddButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📋 Quick Add Items"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="#9b59b6"
+                android:textColor="#ffffff"
+                android:padding="15dp"
+                android:layout_marginBottom="10dp" />
+            <Button
+                android:id="@+id/viewCartButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🛒 View Cart"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="#e67e22"
+                android:textColor="#ffffff"
+                android:padding="15dp"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/chooseDishButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Add certain dish "
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="#9b59b6"
+                android:textColor="#ffffff"
+                android:padding="15dp"
+                android:layout_marginTop="12dp" />
+
+
+
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

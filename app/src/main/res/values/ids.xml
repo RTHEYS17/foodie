@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="dishRecyclerView" type="id" />
+    <item name="categorySpinner" type="id" />
+    <item name="chooseDishButton" type="id" />
+    <item name="dishNameText" type="id" />
+    <item name="dishRadioButton" type="id" />
+    <item name="cartDishPrice" type="id" />
+    <item name="cartDishQuantity" type="id" />
+    <item name="cartPlusButton" type="id" />
+    <item name="cartMinusButton" type="id" />
+    <item name="quickAddCheckBox" type="id" />
+    <item name="quickAddDishName" type="id" />
+    <item name="quickAddCourse" type="id" />
+    <item name="quickAddPrice" type="id" />
+</resources>
