@@ -9,7 +9,7 @@ import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
 class QuickAddAdapter(
-    private val menuItems: List<MenuItem>,
+    private val menuItems: List<Unit>,
     private val onItemSelected: (MenuItem, Boolean) -> Unit
 ) : RecyclerView.Adapter<QuickAddAdapter.QuickAddViewHolder>() {
 
