@@ -9,7 +9,7 @@ import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
 class QuickAddAdapter(
-    private val menuItems: List<Unit>,
+    private val menuItems: List<MenuItem>,
     private val onItemSelected: (MenuItem, Boolean) -> Unit
 ) : RecyclerView.Adapter<QuickAddAdapter.QuickAddViewHolder>() {
 
@@ -29,12 +29,14 @@ class QuickAddAdapter(
     override fun onBindViewHolder(holder: QuickAddViewHolder, position: Int) {
         val menuItem = menuItems[position]
 
+        // Use the correct property names from your MenuItem
         holder.dishNameText.text = menuItem.dishName
-        holder.courseText.text = menuItem.category
+        holder.courseText.text = menuItem.menuItemCategory
         holder.priceText.text = "$${menuItem.price}"
 
-        holder.checkBox.setOnCheckedChangeListener(null) // reset listener before reuse
-        holder.checkBox.isChecked = false // default unchecked
+        // Reset listener to avoid recycled view issues
+        holder.checkBox.setOnCheckedChangeListener(null)
+        holder.checkBox.isChecked = false
 
         holder.checkBox.setOnCheckedChangeListener { _, isChecked ->
             onItemSelected(menuItem, isChecked)
@@ -43,5 +45,7 @@ class QuickAddAdapter(
 
     override fun getItemCount(): Int = menuItems.size
 }
+
+
 
 
