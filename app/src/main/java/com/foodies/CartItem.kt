@@ -1,6 +1,6 @@
 package com.foodies
 
-import MenuItem
+import com.foodies.MenuItem
 import android.os.Parcel
 import android.os.Parcelable
 

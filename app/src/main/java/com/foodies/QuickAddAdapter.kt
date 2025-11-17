@@ -1,6 +1,5 @@
 package com.foodies
 
-import MenuItem
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
@@ -9,7 +8,7 @@ import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
 class QuickAddAdapter(
-    private val menuItems: List<Unit>,
+    private val menuItems: List<MenuItem>,
     private val onItemSelected: (MenuItem, Boolean) -> Unit
 ) : RecyclerView.Adapter<QuickAddAdapter.QuickAddViewHolder>() {
 
@@ -29,12 +28,12 @@ class QuickAddAdapter(
     override fun onBindViewHolder(holder: QuickAddViewHolder, position: Int) {
         val menuItem = menuItems[position]
 
-        // Use the correct property names from your MenuItem
+        // Use actual properties from MenuItem
         holder.dishNameText.text = menuItem.dishName
         holder.courseText.text = menuItem.menuItemCategory
         holder.priceText.text = "$${menuItem.price}"
 
-        // Reset listener to avoid recycled view issues
+        // Reset checkbox listener to avoid recycled view issues
         holder.checkBox.setOnCheckedChangeListener(null)
         holder.checkBox.isChecked = false
 
@@ -45,6 +44,8 @@ class QuickAddAdapter(
 
     override fun getItemCount(): Int = menuItems.size
 }
+
+
 
 
 

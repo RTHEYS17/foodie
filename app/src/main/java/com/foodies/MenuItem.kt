@@ -1,6 +1,7 @@
+package com.foodies
+
 import android.os.Parcelable
 import kotlinx.parcelize.Parcelize
-import java.util.Locale.Category
 
 @Parcelize
 data class MenuItem(
@@ -11,10 +12,7 @@ data class MenuItem(
     val price: String,
     val description: String
 ) : Parcelable {
-    val category: CharSequence?
-        get() {
-            TODO()
-        }
+
     val course: CharSequence?
         get() {
             TODO()

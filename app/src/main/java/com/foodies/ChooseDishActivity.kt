@@ -1,6 +1,6 @@
 package com.foodies
 
-import MenuItem
+import com.foodies.MenuItem
 import android.content.Intent
 import android.os.Bundle
 import android.widget.*

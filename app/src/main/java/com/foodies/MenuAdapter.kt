@@ -1,6 +1,6 @@
 package com.foodies
 
-import MenuItem
+import com.foodies.MenuItem
 import android.annotation.SuppressLint
 import android.graphics.Color
 import android.view.LayoutInflater

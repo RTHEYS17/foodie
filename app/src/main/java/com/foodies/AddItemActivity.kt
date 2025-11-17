@@ -1,6 +1,6 @@
 package com.foodies
 
-import MenuItem
+import com.foodies.MenuItem
 import android.annotation.SuppressLint
 import android.content.Intent
 import androidx.appcompat.app.AppCompatActivity

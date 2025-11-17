@@ -1,6 +1,7 @@
 package com.foodies
 
 import android.content.DialogInterface
+import com.foodies.MenuItem
 import android.os.Bundle
 import android.widget.Button
 import android.widget.TextView
